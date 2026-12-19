@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
+<head> <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KFGRV23F"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>minhaconsultaveiicularrs — Portal Educativo de Transporte de Cargas, Cultura Veicular &amp; Papelaria | Montes Claros/MG</title>
